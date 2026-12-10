@@ -1,0 +1,23 @@
+{
+  "targets": ["history", "current"],
+  "passes": [
+    {
+      "name": "smoothblur:temporal_blend",
+      "intarget": "minecraft:main",
+      "outtarget": "current",
+      "auxtargets": [
+        { "name": "HistorySampler", "id": "history", "bilinear": true }
+      ]
+    },
+    {
+      "name": "minecraft:blit",
+      "intarget": "current",
+      "outtarget": "history"
+    },
+    {
+      "name": "minecraft:blit",
+      "intarget": "current",
+      "outtarget": "minecraft:main"
+    }
+  ]
+}
