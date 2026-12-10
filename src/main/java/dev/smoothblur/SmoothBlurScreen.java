@@ -14,7 +14,7 @@ public final class SmoothBlurScreen extends Screen {
     public SmoothBlurScreen(Screen parent) { super(Text.literal("SmoothBlur")); this.parent = parent; }
 
     @Override public void render(DrawContext ctx, int mouseX, int mouseY, float delta) {
-        renderBackground(ctx);
+        renderBackground(ctx, mouseX, mouseY, delta);
         int left = width / 2 - 155, top = 28;
         ctx.fill(left, top, left + 310, height - 22, 0xF20D111B);
         ctx.fill(left, top, left + 310, top + 58, 0xFF151C2A);
