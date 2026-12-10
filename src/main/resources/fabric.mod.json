@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "smoothblur",
+  "version": "${version}",
+  "name": "SmoothBlur",
+  "description": "A lightweight, configurable camera motion blur engine.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.smoothblur.SmoothBlurClient"] },
+  "mixins": ["smoothblur.client.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.2", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}
